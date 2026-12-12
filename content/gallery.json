@@ -3,6 +3,12 @@
     {
       "type": "image",
       "published": true,
+      "title": "Pizol",
+      "image": "/assets/media/gallery/33044.jpg"
+    },
+    {
+      "type": "image",
+      "published": true,
       "title": "Bergrennen Steckborn",
       "image": "/assets/media/gallery/screenshot-2026-08-22-210417.png",
       "alt": "Bergrennen Steckborn"

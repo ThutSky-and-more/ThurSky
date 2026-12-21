@@ -113,6 +113,12 @@ Unter anderem:
 
 # ☁️ Deployment
 
+## Winterdesign
+
+Von Dezember bis Ende Februar aktiviert `assets/js/site.js` auf den öffentlichen Seiten automatisch das Winterdesign in `assets/css/style.css`: kühle Farben, Schnee auf den Buttons und dezenter Schneefall. Ab März gilt wieder das normale Design. Das Hero-Bild bleibt unter `/assets/images/hero.jpg` austauschbar.
+
+Der Schalter „Schnee an/aus“ speichert die Auswahl nur lokal im Browser. Auf kleinen Bildschirmen werden weniger Flocken angezeigt; bei reduzierter Bewegung wird kein Schneefall gestartet. Bei aktiviertem Datensparmodus startet er ausgeschaltet. In ausgeblendeten Tabs pausiert die Animation. Admin-Backend und CMS erhalten keine Wintereffekte.
+
 Die Website wird vollständig über **Netlify** bereitgestellt.
 
 Verwendete Dienste:
@@ -208,3 +214,4 @@ https://instagram.com/ThurSky.ch
 ---
 
 © 2026 ThurSky – Alle Rechte vorbehalten.
+

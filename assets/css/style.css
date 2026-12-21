@@ -2023,3 +2023,197 @@ body.gallery-viewer-open {
     height: 210px;
   }
 }
+
+
+/* =========================================================
+   WINTER – Dezember bis Februar (aktiviert durch site.js)
+========================================================= */
+
+html[data-season="winter"] {
+  --brand: #245f70;
+  --brand-dark: #173f50;
+  --accent: #c4eaf5;
+  --background: #eef5f9;
+  --border: rgba(88, 135, 159, 0.2);
+  --shadow: 0 12px 28px rgba(35, 74, 96, 0.12);
+  --shadow-small: 0 8px 20px rgba(35, 74, 96, 0.09);
+}
+
+html[data-season="winter"] body {
+  background: radial-gradient(ellipse at 15% 20%, #fff 0, transparent 55%), var(--background);
+}
+
+html[data-season="winter"] .site-header,
+html[data-season="winter"] .site-footer {
+  background: linear-gradient(115deg, #193f50, #276777);
+}
+
+html[data-season="winter"] .site-header {
+  border-bottom: 1px solid rgba(220, 242, 255, 0.4);
+}
+
+html[data-season="winter"] .hero {
+  position: relative;
+  isolation: isolate;
+}
+
+html[data-season="winter"] .hero::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px;
+  height: 19px;
+  background: var(--background);
+  clip-path: polygon(0 62%, 6% 48%, 14% 66%, 24% 42%, 34% 57%, 45% 38%, 56% 62%, 68% 46%, 78% 64%, 89% 40%, 96% 58%, 100% 48%, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+
+html[data-season="winter"] .hero-content {
+  border-color: rgba(224, 244, 255, 0.5);
+  background: linear-gradient(120deg, rgba(17, 40, 56, 0.66), rgba(22, 59, 73, 0.42));
+  box-shadow: inset 0 1px 0 rgba(245, 252, 255, 0.75), 0 12px 40px rgba(8, 27, 39, 0.16);
+}
+
+html[data-season="winter"] .service-card,
+html[data-season="winter"] .price-card,
+html[data-season="winter"] .pricing-card {
+  background: linear-gradient(145deg, #fff 55%, #f0f8fc);
+}
+
+html[data-season="winter"] .btn-accent {
+  box-shadow: 0 8px 18px rgba(75, 140, 169, 0.18);
+}
+
+/* Snow rests above the button padding and never covers the label or click target. */
+html[data-season="winter"] main .btn:not(.btn-danger):not(.btn-light),
+html[data-season="winter"] .menu-toggle {
+  position: relative;
+  overflow: visible;
+}
+
+html[data-season="winter"] main .btn:not(.btn-danger):not(.btn-light)::before,
+html[data-season="winter"] .menu-toggle::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  right: -2px;
+  left: -2px;
+  height: 16px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 24' preserveAspectRatio='none'%3E%3Cpath fill='%23cfe6f1' d='M2 13Q5 4 21 8Q33 0 50 6Q65 2 82 8Q96 1 114 6Q131 0 149 7Q167 3 183 8Q200 0 219 7Q235 4 238 13L237 17Q218 18 199 15Q194 16 193 21Q190 25 187 19L185 16Q154 19 126 15Q105 19 82 16Q72 15 70 22Q66 26 64 18Q32 19 3 17Z'/%3E%3Cpath fill='%23fff' d='M2 11Q5 2 21 6Q33 -2 50 4Q65 0 82 6Q96 -1 114 4Q131 -2 149 5Q167 1 183 6Q200 -2 219 5Q235 2 238 11L237 14Q218 15 199 12Q194 13 193 18Q190 22 187 16L185 13Q154 16 126 12Q105 16 82 13Q72 12 70 19Q66 23 64 15Q32 16 3 14Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 2px rgba(40, 80, 105, 0.16));
+  pointer-events: none;
+}
+
+.winter-snowfall {
+  position: fixed;
+  z-index: 2900;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.winter-snowflake {
+  position: absolute;
+  top: -28px;
+  color: #fff;
+  line-height: 1;
+  text-shadow: 0 1px 2px rgba(35, 74, 96, 0.2);
+  animation: winter-snowfall var(--snow-duration) var(--snow-delay) linear infinite;
+}
+
+.winter-snowfall[data-paused="true"] .winter-snowflake {
+  animation-play-state: paused;
+}
+
+@keyframes winter-snowfall {
+  0% { transform: translate3d(0, 0, 0) rotate(0); opacity: 0; }
+  8% { opacity: var(--snow-opacity); }
+  90% { opacity: var(--snow-opacity); }
+  100% { transform: translate3d(var(--snow-drift), calc(100vh + 56px), 0) rotate(var(--snow-turn)); opacity: 0; }
+}
+
+.winter-toggle {
+  position: fixed;
+  z-index: 2901;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #b7d5e2;
+  border-radius: 24px;
+  background: #f6fbff;
+  color: #214e60;
+  box-shadow: 0 4px 16px rgba(26, 63, 83, 0.16);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.winter-toggle[hidden] { display: none; }
+.winter-toggle:hover { background: #e4f3fa; }
+.winter-toggle[aria-pressed="false"] { background: #eaf1f5; }
+.winter-toggle:focus-visible {
+  outline: 3px solid #245f70;
+  outline-offset: 3px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.header-actions .winter-toggle {
+  position: static;
+  flex-shrink: 0;
+  border-color: rgba(224, 244, 255, 0.35);
+  background: rgba(235, 248, 255, 0.1);
+  color: #fff;
+  box-shadow: none;
+}
+
+.header-actions .winter-toggle:hover,
+.header-actions .winter-toggle[aria-pressed="true"] {
+  background: rgba(235, 248, 255, 0.2);
+}
+
+.header-actions .winter-toggle:focus-visible {
+  outline-color: #d9f2ff;
+}
+
+@media (max-width: 759px) {
+  .header-actions .winter-toggle {
+    width: 44px;
+    padding: 8px;
+    gap: 0;
+    font-size: 1.2rem;
+  }
+
+  .header-actions .winter-toggle > span:last-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-snowfall,
+  .winter-toggle { display: none; }
+  .winter-snowflake { animation: none; }
+}
+
+@media print {
+  .winter-snowfall,
+  .winter-toggle { display: none; }
+  html[data-season="winter"] main .btn::before,
+  html[data-season="winter"] .menu-toggle::before { display: none; }
+}
+

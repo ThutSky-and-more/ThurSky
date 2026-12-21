@@ -2030,26 +2030,50 @@ body.gallery-viewer-open {
 ========================================================= */
 
 html[data-season="winter"] {
-  --brand: #245f70;
-  --brand-dark: #173f50;
-  --accent: #c4eaf5;
-  --background: #eef5f9;
-  --border: rgba(88, 135, 159, 0.2);
-  --shadow: 0 12px 28px rgba(35, 74, 96, 0.12);
-  --shadow-small: 0 8px 20px rgba(35, 74, 96, 0.09);
+  --brand: #255f7d;
+  --brand-dark: #173e58;
+  --accent: #c4eafa;
+  --background: #edf6fd;
+  --border: rgba(118, 171, 204, 0.35);
+  --shadow: 0 14px 32px rgba(39, 83, 117, 0.14);
+  --shadow-small: 0 8px 22px rgba(39, 83, 117, 0.11);
+  --winter-snow-cap: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20480%2040%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23c4ddea%22%20d%3D%22M2%2019Q10%205%2032%2012Q52-2%2078%208Q105%200%20134%2013Q156%202%20183%208Q211-2%20241%2010Q270%203%20297%2012Q324-2%20352%209Q377%201%20407%2012Q432%200%20458%2010Q479%207%20479%2022L478%2028Q449%2031%20419%2025Q413%2025%20411%2034Q408%2042%20404%2034L402%2028Q368%2033%20336%2026Q308%2033%20278%2027Q270%2027%20269%2036Q265%2043%20261%2034L259%2028Q224%2032%20193%2026Q165%2032%20139%2027Q132%2028%20131%2036Q127%2043%20124%2034L122%2028Q91%2032%2064%2027Q34%2032%203%2028Z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M2%2014Q10%200%2032%207Q52-7%2078%203Q105-5%20134%208Q156-3%20183%203Q211-7%20241%205Q270-2%20297%207Q324-7%20352%204Q377-4%20407%207Q432-5%20458%205Q479%202%20479%2017L478%2023Q449%2026%20419%2020Q413%2020%20411%2029Q408%2037%20404%2029L402%2023Q368%2028%20336%2021Q308%2028%20278%2022Q270%2022%20269%2031Q265%2038%20261%2029L259%2023Q224%2027%20193%2021Q165%2027%20139%2022Q132%2023%20131%2031Q127%2038%20124%2029L122%2023Q91%2027%2064%2022Q34%2027%203%2023Z%22%2F%3E%3C%2Fsvg%3E");
+  --winter-crystal: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23a9d6ed%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%207V93M13%2028L87%2072M13%2072L87%2028M39%2018L50%2029L61%2018M39%2082L50%2071L61%2082M17%2042L32%2040L31%2025M83%2058L68%2060L69%2075M17%2058L32%2060L31%2075M83%2042L68%2040L69%2025M50%2039L60%2045V56L50%2062L40%2056V45Z%22%2F%3E%3C%2Fsvg%3E");
 }
 
 html[data-season="winter"] body {
-  background: radial-gradient(ellipse at 15% 20%, #fff 0, transparent 55%), var(--background);
+  background: linear-gradient(135deg, #f8fcff 10%, #e5f1fb 55%, #f4faff);
 }
 
 html[data-season="winter"] .site-header,
 html[data-season="winter"] .site-footer {
-  background: linear-gradient(115deg, #193f50, #276777);
+  background: linear-gradient(115deg, #143449, #286581);
 }
 
 html[data-season="winter"] .site-header {
-  border-bottom: 1px solid rgba(220, 242, 255, 0.4);
+  border-bottom: 1px solid rgba(235, 249, 255, 0.8);
+  box-shadow: 0 5px 22px rgba(19, 52, 73, 0.25);
+}
+
+html[data-season="winter"] .site-header::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset-inline: 0;
+  bottom: -25px;
+  height: 28px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20360%2036%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23c3e0ef%22%20fill-opacity%3D%22.9%22%20d%3D%22M0%200H360V7L344%208L339%2023L334%208L303%208L299%2033L294%208L269%208L265%2019L261%208L219%208L215%2028L209%208L182%208L178%2016L174%208L138%208L133%2036L127%208L96%208L92%2024L87%208L58%208L54%2018L50%208L22%208L17%2031L12%208H0Z%22%2F%3E%3Cpath%20fill%3D%22%23f7fcff%22%20d%3D%22M0%200H360V4L343%205L339%2017L336%205L301%205L299%2024L296%205L267%205L265%2013L263%205L217%205L215%2021L212%205L180%205L178%2011L176%205L136%205L133%2027L130%205L94%205L92%2018L89%205L56%205L54%2012L52%205L20%205L17%2023L14%205H0Z%22%2F%3E%3C%2Fsvg%3E") left top / 280px 28px repeat-x;
+  filter: drop-shadow(0 2px 2px rgba(19, 52, 73, 0.12));
+  pointer-events: none;
+}
+
+html[data-season="winter"] .header-inner {
+  z-index: 1;
+}
+
+html[data-season="winter"] .site-nav {
+  border: 1px solid rgba(210, 236, 252, 0.5);
+  background: linear-gradient(145deg, #173e58, #285f7a);
 }
 
 html[data-season="winter"] .hero {
@@ -2057,34 +2081,95 @@ html[data-season="winter"] .hero {
   isolation: isolate;
 }
 
+html[data-season="winter"] .hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    var(--winter-crystal) left 4% top 12% / clamp(60px, 8vw, 120px) auto no-repeat,
+    var(--winter-crystal) right 5% top 22% / clamp(45px, 6vw, 86px) auto no-repeat,
+    linear-gradient(180deg, rgba(177, 220, 249, 0.2), transparent 55%, rgba(175, 212, 238, 0.18));
+  pointer-events: none;
+}
+
 html[data-season="winter"] .hero::after {
   content: "";
   position: absolute;
   inset-inline: 0;
-  bottom: -1px;
-  height: 19px;
-  background: var(--background);
-  clip-path: polygon(0 62%, 6% 48%, 14% 66%, 24% 42%, 34% 57%, 45% 38%, 56% 62%, 68% 46%, 78% 64%, 89% 40%, 96% 58%, 100% 48%, 100% 100%, 0 100%);
+  bottom: -2px;
+  height: 88px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201440%20110%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23e2eff8%22%20fill-opacity%3D%22.65%22%20d%3D%22M0%2038Q130-1%20299%2035T620%2032T955%2030T1260%2024T1440%2035V110H0Z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M0%2053Q150%2015%20321%2052T683%2049T1032%2042T1440%2043V110H0Z%22%2F%3E%3Cpath%20fill%3D%22%23dbeaf6%22%20fill-opacity%3D%22.7%22%20d%3D%22M0%2070Q173%2042%20344%2068T681%2072T1031%2066T1440%2059V110H0Z%22%2F%3E%3Cpath%20fill%3D%22%23f8fcff%22%20d%3D%22M0%2084Q162%2061%20322%2083T640%2088T986%2080T1260%2086T1440%2079V110H0Z%22%2F%3E%3C%2Fsvg%3E") center bottom / 100% 100% no-repeat;
   pointer-events: none;
 }
 
 html[data-season="winter"] .hero-content {
-  border-color: rgba(224, 244, 255, 0.5);
-  background: linear-gradient(120deg, rgba(17, 40, 56, 0.66), rgba(22, 59, 73, 0.42));
-  box-shadow: inset 0 1px 0 rgba(245, 252, 255, 0.75), 0 12px 40px rgba(8, 27, 39, 0.16);
+  position: relative;
+  padding: 34px 30px;
+  border-color: rgba(235, 249, 255, 0.85);
+  background: linear-gradient(125deg, rgba(20, 53, 78, 0.8), rgba(31, 76, 105, 0.62));
+  box-shadow: inset 0 0 22px rgba(208, 237, 255, 0.14), 0 16px 45px rgba(8, 27, 45, 0.2);
+  backdrop-filter: blur(5px);
 }
 
-html[data-season="winter"] .service-card,
-html[data-season="winter"] .price-card,
-html[data-season="winter"] .pricing-card {
-  background: linear-gradient(145deg, #fff 55%, #f0f8fc);
+html[data-season="winter"] .hero-content::before {
+  content: "";
+  position: absolute;
+  top: -16px;
+  right: -3px;
+  left: -3px;
+  height: 31px;
+  background: var(--winter-snow-cap) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(72, 118, 152, 0.2));
+  pointer-events: none;
+}
+
+html[data-season="winter"] .hero h1 {
+  text-shadow: 0 2px 0 #b7d6ec, 0 5px 22px rgba(0, 20, 40, 0.25);
+}
+
+html[data-season="winter"] main :is(.box, .card, .service-card, .price-card, .pricing-card) {
+  position: relative;
+  overflow: visible;
+  border-color: #c4ddec;
+  background: linear-gradient(135deg, #fff 30%, #edf7ff);
+  box-shadow: inset 0 2px 0 #fff, var(--shadow);
+}
+
+html[data-season="winter"] main :is(.box, .card, .service-card, .price-card, .pricing-card)::before {
+  content: "";
+  position: absolute;
+  top: -13px;
+  right: -2px;
+  left: -2px;
+  height: 27px;
+  background: var(--winter-snow-cap) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 2px rgba(84, 135, 171, 0.2));
+  pointer-events: none;
+}
+
+html[data-season="winter"] main :is(.box, .service-card, .price-card, .pricing-card)::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 55px;
+  height: 55px;
+  background: var(--winter-crystal) center / contain no-repeat;
+  opacity: 0.28;
+  pointer-events: none;
+}
+
+html[data-season="winter"] .btn-primary {
+  box-shadow: 0 9px 20px rgba(31, 85, 122, 0.24), inset 0 1px 0 rgba(220, 244, 255, 0.3);
 }
 
 html[data-season="winter"] .btn-accent {
-  box-shadow: 0 8px 18px rgba(75, 140, 169, 0.18);
+  box-shadow: 0 8px 18px rgba(75, 140, 169, 0.2);
 }
 
-/* Snow rests above the button padding and never covers the label or click target. */
+/* The snow sits above the label; every decorative surface lets clicks through. */
 html[data-season="winter"] main .btn:not(.btn-danger):not(.btn-light),
 html[data-season="winter"] .menu-toggle {
   position: relative;
@@ -2095,12 +2180,29 @@ html[data-season="winter"] main .btn:not(.btn-danger):not(.btn-light)::before,
 html[data-season="winter"] .menu-toggle::before {
   content: "";
   position: absolute;
-  top: -7px;
-  right: -2px;
-  left: -2px;
-  height: 16px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 24' preserveAspectRatio='none'%3E%3Cpath fill='%23cfe6f1' d='M2 13Q5 4 21 8Q33 0 50 6Q65 2 82 8Q96 1 114 6Q131 0 149 7Q167 3 183 8Q200 0 219 7Q235 4 238 13L237 17Q218 18 199 15Q194 16 193 21Q190 25 187 19L185 16Q154 19 126 15Q105 19 82 16Q72 15 70 22Q66 26 64 18Q32 19 3 17Z'/%3E%3Cpath fill='%23fff' d='M2 11Q5 2 21 6Q33 -2 50 4Q65 0 82 6Q96 -1 114 4Q131 -2 149 5Q167 1 183 6Q200 -2 219 5Q235 2 238 11L237 14Q218 15 199 12Q194 13 193 18Q190 22 187 16L185 13Q154 16 126 12Q105 16 82 13Q72 12 70 19Q66 23 64 15Q32 16 3 14Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-  filter: drop-shadow(0 2px 2px rgba(40, 80, 105, 0.16));
+  top: -12px;
+  right: -3px;
+  left: -3px;
+  height: 24px;
+  background: var(--winter-snow-cap) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 2px rgba(40, 80, 105, 0.22));
+  pointer-events: none;
+}
+
+html[data-season="winter"] .site-footer {
+  position: relative;
+  margin-top: 45px;
+  padding-top: 40px;
+  border-top: 2px solid #d4e8f6;
+}
+
+html[data-season="winter"] .site-footer::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: -86px;
+  height: 96px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20720%2096%22%3E%3Cdefs%3E%3Cg%20id%3D%22fir%22%3E%3Cpath%20fill%3D%22%2332657d%22%20d%3D%22M0%200L-11%2020H-6L-18%2037H-10L-25%2057H25L10%2037H18L6%2020H11Z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M0%200L-11%2020H-6L0%2014L6%2020H11ZM-9%2025L-18%2037H-10L0%2031L10%2037H18L9%2025L0%2029ZM-14%2043L-25%2057H-13L0%2050L13%2057H25L14%2043L0%2048Z%22%2F%3E%3Cpath%20fill%3D%22%2332657d%22%20d%3D%22M-3%2056H3V70H-3Z%22%2F%3E%3C%2Fg%3E%3C%2Fdefs%3E%3Cg%20opacity%3D%22.3%22%3E%3Cuse%20href%3D%22%23fir%22%20transform%3D%22translate(52%2027)%20scale(.8)%22%2F%3E%3Cuse%20href%3D%22%23fir%22%20transform%3D%22translate(102%208)%22%2F%3E%3Cuse%20href%3D%22%23fir%22%20transform%3D%22translate(150%2034)%20scale(.7)%22%2F%3E%3Cuse%20href%3D%22%23fir%22%20transform%3D%22translate(540%2021)%20scale(.9)%22%2F%3E%3Cuse%20href%3D%22%23fir%22%20transform%3D%22translate(590%200)%20scale(1.1)%22%2F%3E%3Cuse%20href%3D%22%23fir%22%20transform%3D%22translate(645%2031)%20scale(.7)%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%23d8eaf6%22%20d%3D%22M0%2084Q95%2060%20188%2082T363%2084T544%2080T720%2083V96H0Z%22%2F%3E%3Cpath%20fill%3D%22%23f8fcff%22%20d%3D%22M0%2090Q90%2070%20190%2088T375%2090T555%2086T720%2090V96H0Z%22%2F%3E%3C%2Fsvg%3E") center bottom / 720px 96px repeat-x;
   pointer-events: none;
 }
 
@@ -2115,11 +2217,15 @@ html[data-season="winter"] .menu-toggle::before {
 
 .winter-snowflake {
   position: absolute;
-  top: -28px;
+  top: -32px;
   color: #fff;
   line-height: 1;
-  text-shadow: 0 1px 2px rgba(35, 74, 96, 0.2);
+  text-shadow: 0 1px 3px rgba(40, 90, 125, 0.35);
   animation: winter-snowfall var(--snow-duration) var(--snow-delay) linear infinite;
+}
+
+.winter-snowflake-close {
+  filter: blur(0.6px);
 }
 
 .winter-snowfall[data-paused="true"] .winter-snowflake {
@@ -2130,7 +2236,38 @@ html[data-season="winter"] .menu-toggle::before {
   0% { transform: translate3d(0, 0, 0) rotate(0); opacity: 0; }
   8% { opacity: var(--snow-opacity); }
   90% { opacity: var(--snow-opacity); }
-  100% { transform: translate3d(var(--snow-drift), calc(100vh + 56px), 0) rotate(var(--snow-turn)); opacity: 0; }
+  100% { transform: translate3d(var(--snow-drift), calc(100vh + 64px), 0) rotate(var(--snow-turn)); opacity: 0; }
+}
+
+@media (max-width: 759px) {
+  html[data-season="winter"] .hero-content {
+    padding: 24px 14px;
+  }
+
+  html[data-season="winter"] .hero::after {
+    height: 52px;
+  }
+
+  html[data-season="winter"] .hero::before {
+    background-position: left 3% top 6%, right 4% bottom 18%, center;
+  }
+
+  html[data-season="winter"] .site-header::after {
+    bottom: -18px;
+    height: 21px;
+    background-size: 230px 21px;
+  }
+
+  html[data-season="winter"] .site-footer::before {
+    top: -54px;
+    height: 64px;
+    background-size: 480px 64px;
+  }
+
+  html[data-season="winter"] main :is(.box, .card, .service-card, .price-card, .pricing-card)::before {
+    top: -10px;
+    height: 23px;
+  }
 }
 
 .winter-toggle {
@@ -2213,7 +2350,10 @@ html[data-season="winter"] .menu-toggle::before {
 @media print {
   .winter-snowfall,
   .winter-toggle { display: none; }
-  html[data-season="winter"] main .btn::before,
+  html[data-season="winter"] :is(.site-header, .hero, .hero-content, .site-footer)::before,
+  html[data-season="winter"] :is(.site-header, .hero)::after,
+  html[data-season="winter"] main :is(.box, .card, .service-card, .price-card, .pricing-card, .btn)::before,
+  html[data-season="winter"] main :is(.box, .service-card, .price-card, .pricing-card)::after,
   html[data-season="winter"] .menu-toggle::before { display: none; }
 }
 

@@ -58,21 +58,22 @@
     layer.className = 'winter-snowfall';
     layer.setAttribute('aria-hidden', 'true');
     layer.inert = true;
-    const count = smallScreen.matches ? 18 : 36;
+    const count = smallScreen.matches ? 32 : 72;
     const flakes = document.createDocumentFragment();
     for (let index = 0; index < count; index += 1) {
       const flake = document.createElement('span');
-      const crystal = index % 4 === 0;
-      const duration = 14 + Math.random() * 14;
-      flake.className = 'winter-snowflake';
+      const crystal = index % 3 === 0;
+      const close = index % 5 === 0;
+      const duration = (close ? 10 : 16) + Math.random() * 12;
+      flake.className = close ? 'winter-snowflake winter-snowflake-close' : 'winter-snowflake';
       flake.textContent = crystal ? '❄' : '•';
       flake.style.left = `${(index + Math.random()) * 100 / count}%`;
-      flake.style.fontSize = `${crystal ? 11 + Math.random() * 7 : 5 + Math.random() * 7}px`;
+      flake.style.fontSize = `${crystal ? 14 + Math.random() * 10 : 6 + Math.random() * 10}px`;
       flake.style.setProperty('--snow-duration', `${duration}s`);
       flake.style.setProperty('--snow-delay', `${-Math.random() * duration}s`);
-      flake.style.setProperty('--snow-drift', `${Math.random() * 70 - 35}px`);
+      flake.style.setProperty('--snow-drift', `${Math.random() * 140 - 70}px`);
       flake.style.setProperty('--snow-turn', `${Math.random() * 180 - 90}deg`);
-      flake.style.setProperty('--snow-opacity', String(0.35 + Math.random() * 0.4));
+      flake.style.setProperty('--snow-opacity', String(0.48 + Math.random() * 0.45));
       flakes.append(flake);
     }
     layer.append(flakes);

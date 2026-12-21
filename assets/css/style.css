@@ -2055,78 +2055,9 @@ html[data-season="winter"] .site-header {
   box-shadow: 0 5px 22px rgba(19, 52, 73, 0.25);
 }
 
-html[data-season="winter"] .site-header::after {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  inset-inline: 0;
-  bottom: -25px;
-  height: 28px;
-  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20360%2036%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23c3e0ef%22%20fill-opacity%3D%22.9%22%20d%3D%22M0%200H360V7L344%208L339%2023L334%208L303%208L299%2033L294%208L269%208L265%2019L261%208L219%208L215%2028L209%208L182%208L178%2016L174%208L138%208L133%2036L127%208L96%208L92%2024L87%208L58%208L54%2018L50%208L22%208L17%2031L12%208H0Z%22%2F%3E%3Cpath%20fill%3D%22%23f7fcff%22%20d%3D%22M0%200H360V4L343%205L339%2017L336%205L301%205L299%2024L296%205L267%205L265%2013L263%205L217%205L215%2021L212%205L180%205L178%2011L176%205L136%205L133%2027L130%205L94%205L92%2018L89%205L56%205L54%2012L52%205L20%205L17%2023L14%205H0Z%22%2F%3E%3C%2Fsvg%3E") left top / 280px 28px repeat-x;
-  filter: drop-shadow(0 2px 2px rgba(19, 52, 73, 0.12));
-  pointer-events: none;
-}
-
-html[data-season="winter"] .header-inner {
-  z-index: 1;
-}
-
 html[data-season="winter"] .site-nav {
   border: 1px solid rgba(210, 236, 252, 0.5);
   background: linear-gradient(145deg, #173e58, #285f7a);
-}
-
-html[data-season="winter"] .hero {
-  position: relative;
-  isolation: isolate;
-}
-
-html[data-season="winter"] .hero::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  border-radius: inherit;
-  background:
-    var(--winter-crystal) left 4% top 12% / clamp(60px, 8vw, 120px) auto no-repeat,
-    var(--winter-crystal) right 5% top 22% / clamp(45px, 6vw, 86px) auto no-repeat,
-    linear-gradient(180deg, rgba(177, 220, 249, 0.2), transparent 55%, rgba(175, 212, 238, 0.18));
-  pointer-events: none;
-}
-
-html[data-season="winter"] .hero::after {
-  content: "";
-  position: absolute;
-  inset-inline: 0;
-  bottom: -2px;
-  height: 88px;
-  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201440%20110%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22%23e2eff8%22%20fill-opacity%3D%22.65%22%20d%3D%22M0%2038Q130-1%20299%2035T620%2032T955%2030T1260%2024T1440%2035V110H0Z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M0%2053Q150%2015%20321%2052T683%2049T1032%2042T1440%2043V110H0Z%22%2F%3E%3Cpath%20fill%3D%22%23dbeaf6%22%20fill-opacity%3D%22.7%22%20d%3D%22M0%2070Q173%2042%20344%2068T681%2072T1031%2066T1440%2059V110H0Z%22%2F%3E%3Cpath%20fill%3D%22%23f8fcff%22%20d%3D%22M0%2084Q162%2061%20322%2083T640%2088T986%2080T1260%2086T1440%2079V110H0Z%22%2F%3E%3C%2Fsvg%3E") center bottom / 100% 100% no-repeat;
-  pointer-events: none;
-}
-
-html[data-season="winter"] .hero-content {
-  position: relative;
-  padding: 34px 30px;
-  border-color: rgba(235, 249, 255, 0.85);
-  background: linear-gradient(125deg, rgba(20, 53, 78, 0.8), rgba(31, 76, 105, 0.62));
-  box-shadow: inset 0 0 22px rgba(208, 237, 255, 0.14), 0 16px 45px rgba(8, 27, 45, 0.2);
-  backdrop-filter: blur(5px);
-}
-
-html[data-season="winter"] .hero-content::before {
-  content: "";
-  position: absolute;
-  top: -16px;
-  right: -3px;
-  left: -3px;
-  height: 31px;
-  background: var(--winter-snow-cap) center / 100% 100% no-repeat;
-  filter: drop-shadow(0 2px 3px rgba(72, 118, 152, 0.2));
-  pointer-events: none;
-}
-
-html[data-season="winter"] .hero h1 {
-  text-shadow: 0 2px 0 #b7d6ec, 0 5px 22px rgba(0, 20, 40, 0.25);
 }
 
 html[data-season="winter"] main :is(.box, .card, .service-card, .price-card, .pricing-card) {
@@ -2170,14 +2101,12 @@ html[data-season="winter"] .btn-accent {
 }
 
 /* The snow sits above the label; every decorative surface lets clicks through. */
-html[data-season="winter"] main .btn:not(.btn-danger):not(.btn-light),
-html[data-season="winter"] .menu-toggle {
+html[data-season="winter"] main .btn:not(.btn-danger):not(.btn-light) {
   position: relative;
   overflow: visible;
 }
 
-html[data-season="winter"] main .btn:not(.btn-danger):not(.btn-light)::before,
-html[data-season="winter"] .menu-toggle::before {
+html[data-season="winter"] main .btn:not(.btn-danger):not(.btn-light)::before {
   content: "";
   position: absolute;
   top: -12px;
@@ -2240,24 +2169,6 @@ html[data-season="winter"] .site-footer::before {
 }
 
 @media (max-width: 759px) {
-  html[data-season="winter"] .hero-content {
-    padding: 24px 14px;
-  }
-
-  html[data-season="winter"] .hero::after {
-    height: 52px;
-  }
-
-  html[data-season="winter"] .hero::before {
-    background-position: left 3% top 6%, right 4% bottom 18%, center;
-  }
-
-  html[data-season="winter"] .site-header::after {
-    bottom: -18px;
-    height: 21px;
-    background-size: 230px 21px;
-  }
-
   html[data-season="winter"] .site-footer::before {
     top: -54px;
     height: 64px;
@@ -2350,10 +2261,8 @@ html[data-season="winter"] .site-footer::before {
 @media print {
   .winter-snowfall,
   .winter-toggle { display: none; }
-  html[data-season="winter"] :is(.site-header, .hero, .hero-content, .site-footer)::before,
-  html[data-season="winter"] :is(.site-header, .hero)::after,
+  html[data-season="winter"] .site-footer::before,
   html[data-season="winter"] main :is(.box, .card, .service-card, .price-card, .pricing-card, .btn)::before,
-  html[data-season="winter"] main :is(.box, .service-card, .price-card, .pricing-card)::after,
-  html[data-season="winter"] .menu-toggle::before { display: none; }
+  html[data-season="winter"] main :is(.box, .service-card, .price-card, .pricing-card)::after { display: none; }
 }
 

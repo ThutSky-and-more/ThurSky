@@ -2267,42 +2267,23 @@ html[data-season="winter"] .site-footer::before {
 }
 
 
-.hero .values {
-  font-size: 1rem;
-  font-weight: 700;
-  margin: 1rem auto 1.4rem;
-}
 .hero h1, .box { overflow-wrap: anywhere; }
-.more { margin: .5rem 0; }
-.more > summary {
+.price-row {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .7rem;
-  min-height: 44px;
-  cursor: pointer;
-  color: var(--brand-dark);
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
   font-weight: 700;
-  list-style: none;
 }
-.more > summary::-webkit-details-marker { display: none; }
-.more > summary::after {
-  content: "";
-  width: .48rem;
-  height: .48rem;
-  flex: none;
-  border: solid currentColor;
-  border-width: 0 2px 2px 0;
-  transform: rotate(45deg) translateY(-2px);
+.price-row strong { white-space: nowrap; color: var(--brand-dark); }
+.price-row small {
+  display: block;
+  margin-top: .3rem;
+  font-size: .95rem;
+  font-weight: 400;
+  color: var(--muted);
 }
-.more[open] > summary::after { transform: rotate(225deg); }
-.more > summary:hover { text-decoration: underline; }
-.hero .more > summary { color: white; }
-.hero .more p { font-size: 1rem; }
-.price-list .more { border-top: 1px solid var(--border); margin: 0; }
-.price-list summary { padding: .75rem 0; text-align: left; }
-.price-list strong { margin-left: auto; white-space: nowrap; }
-.price-list p { margin: 0 0 1rem; }
 [data-reviews][hidden] { display: none; }
 [data-reviews] blockquote {
   border-left: 3px solid var(--accent);
@@ -2324,3 +2305,11 @@ html[data-season="winter"] .site-footer::before {
   gap: 1rem;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
 }
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.25rem;
+}
+.service-card[id] { scroll-margin-top: 8rem; }

@@ -32,7 +32,7 @@ document.querySelector("#orderForm")?.addEventListener("submit", async (event) =
       customer_message: document.querySelector("#message").value.trim()
     }) });
     event.currentTarget.reset();
-    result.innerHTML = '<div class="notice notice-success">Danke! Die Anfrage wurde deinem Kundenkonto hinzugefügt.</div>';
+    result.innerHTML = '<div class="notice notice-success">Danke! Die Anfrage wurde Ihrem Kundenkonto hinzugefügt.</div>';
   } catch (error) {
     result.innerHTML = `<div class="notice notice-error">${error.message}</div>`;
   }
@@ -48,7 +48,7 @@ function updateLoginState(user) {
     button.textContent = "Kundenkonto öffnen";
     button.onclick = () => { location.href = "/konto/"; };
   } else {
-    notice.textContent = "Bitte melde dich an, bevor du die Anfrage sendest.";
+    notice.textContent = "Bitte melden Sie sich an, bevor Sie die Anfrage senden.";
     notice.className = "notice";
     button.textContent = "Anmelden";
     button.onclick = () => identity?.open("login");

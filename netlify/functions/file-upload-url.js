@@ -119,7 +119,7 @@ async function requireAdmin(event) {
   if (!response.ok || !user) {
     throw httpError(
       401,
-      "Deine Anmeldung konnte nicht bestätigt werden."
+      "Ihre Anmeldung konnte nicht bestätigt werden."
     );
   }
 

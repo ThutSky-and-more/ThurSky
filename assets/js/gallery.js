@@ -320,7 +320,7 @@
             )}"
           >
 
-          Dein Browser unterstützt
+          Ihr Browser unterstützt
           dieses Video nicht.
         </video>
 
@@ -632,7 +632,7 @@
               )}"
             >
 
-            Dein Browser unterstützt
+            Ihr Browser unterstützt
             dieses Video nicht.
           </video>
 

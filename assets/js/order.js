@@ -17,7 +17,7 @@
     const fd=new FormData(form);
     try{
       const data=await ThurSkyApi.request('/.netlify/functions/orders',{method:'POST',body:JSON.stringify(Object.fromEntries(fd.entries()))});
-      result.className='notice success';result.textContent=`Danke! Deine Anfrage ${data.order?.order_number||''} wurde gespeichert.`;form.reset();
+      result.className='notice success';result.textContent=`Danke! Ihre Anfrage ${data.order?.order_number||''} wurde gespeichert.`;form.reset();
     }catch(err){result.className='notice error';result.textContent=`Fehler: ${err.message}`;}
   });
 })();

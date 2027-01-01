@@ -9,14 +9,17 @@
     const valid = items.filter(item =>
       [item?.firstName, item?.quote].every(value => typeof value === "string" && value.trim())
     );
+    const list = document.createElement("div");
+    list.className = "review-list";
     for (const { firstName, quote } of valid.slice(0, 3)) {
       const review = document.createElement("blockquote");
       review.textContent = "«" + quote.trim() + "»";
       const author = document.createElement("strong");
       author.textContent = firstName.trim();
       review.append(author);
-      section.append(review);
+      list.append(review);
     }
+    section.append(list);
     section.hidden = !valid.length;
   } catch (error) {
     console.warn("Kundenstimmen konnten nicht geladen werden.", error);

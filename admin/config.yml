@@ -188,7 +188,7 @@ collections:
                 required: false
 
                 hint: >
-                  Kurze Beschreibung der Aufnahme.
+                  Bei freigegebenen Projekten kurz Ziel, Planung und Ergebnis beschreiben. Das Aufnahmejahr im Titel ergänzen.
 
 
               # ---------------------------------------------

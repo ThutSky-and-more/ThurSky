@@ -2299,3 +2299,14 @@ html[data-season="winter"] .site-footer::before {
 @media (max-width: 540px) {
   .hero:not(.small) h1 { font-size: 8vw; }
 }
+
+.feedback-request {
+  margin-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+[data-reviews] .review-list {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}

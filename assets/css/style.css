@@ -2267,11 +2267,6 @@ html[data-season="winter"] .site-footer::before {
 }
 
 
-.hero .values {
-  font-size: 1rem;
-  font-weight: 700;
-  margin: 1rem auto 1.4rem;
-}
 .hero h1, .box { overflow-wrap: anywhere; }
 .price-row {
   display: flex;
@@ -2310,3 +2305,11 @@ html[data-season="winter"] .site-footer::before {
   gap: 1rem;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
 }
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.25rem;
+}
+.service-card[id] { scroll-margin-top: 8rem; }

@@ -213,3 +213,20 @@ collections:
                 name: "published"
                 widget: "boolean"
                 default: true
+
+  - name: "reviews"
+    label: "Kundenstimmen"
+    files:
+      - name: "reviews"
+        label: "Freigegebene Kundenstimmen"
+        file: "content/reviews.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Kundenstimmen"
+            hint: "Nur mit Einwilligung eintragen. Die Datei ist öffentlich. Die ersten drei Stimmen erscheinen auf der Website."
+            widget: "list"
+            required: false
+            fields:
+              - {name: "firstName", label: "Vorname", widget: "string"}
+              - {name: "quote", label: "Originalzitat", widget: "text"}

@@ -2266,3 +2266,47 @@ html[data-season="winter"] .site-footer::before {
   html[data-season="winter"] main :is(.box, .service-card, .price-card, .pricing-card)::after { display: none; }
 }
 
+
+.hero .values {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1rem auto 1.4rem;
+}
+.hero h1, .box { overflow-wrap: anywhere; }
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--border);
+  font-weight: 700;
+}
+.price-row strong { white-space: nowrap; color: var(--brand-dark); }
+.price-row small {
+  display: block;
+  margin-top: .3rem;
+  font-size: .95rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+[data-reviews][hidden] { display: none; }
+[data-reviews] blockquote {
+  border-left: 3px solid var(--accent);
+  margin: 1rem 0;
+  padding-left: 1rem;
+}
+[data-reviews] strong { display: block; color: var(--brand-dark); }
+@media (max-width: 540px) {
+  .hero:not(.small) h1 { font-size: 8vw; }
+}
+
+.feedback-request {
+  margin-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  padding-top: 1rem;
+}
+[data-reviews] .review-list {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}

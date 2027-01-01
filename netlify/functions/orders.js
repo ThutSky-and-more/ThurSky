@@ -218,7 +218,7 @@ async function getVerifiedIdentityUser(event) {
 
     throw httpError(
       401,
-      "Deine Anmeldung konnte nicht bestätigt werden. Bitte melde dich erneut an."
+      "Ihre Anmeldung konnte nicht bestätigt werden. Bitte melden Sie sich erneut an."
     );
   }
 

@@ -106,7 +106,7 @@ async function requireUser(event) {
   if (!response.ok || !user) {
     throw httpError(
       401,
-      "Deine Anmeldung konnte nicht bestätigt werden."
+      "Ihre Anmeldung konnte nicht bestätigt werden."
     );
   }
 
@@ -271,7 +271,7 @@ exports.handler = async function handler(
     ) {
       throw httpError(
         403,
-        "Du darfst diese Datei nicht herunterladen."
+        "Sie dürfen diese Datei nicht herunterladen."
       );
     }
 

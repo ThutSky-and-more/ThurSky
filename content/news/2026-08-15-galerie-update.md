@@ -1,12 +1,8 @@
 ---
-title: Galerie update
+title: Neues aus der Galerie
 date: 2026-08-15T16:54:00+02:00
 description: Videos aus der Luft.
 image: /assets/images/news/dji_0557.jpg
 published: true
 ---
-Ab sofort gibt es in unserer Galerie nicht nur Bilder, sondern auch **Videos aus der Luft**.
-
-So können wir unsere Drohnenaufnahmen noch vielseitiger zeigen und euch einen noch besseren Eindruck von unseren Projekten und Perspektiven aus dem Thurgau geben.
-
-Schaut gerne in der Galerie vorbei – weitere Videos folgen laufend.
+In meiner [Galerie](/galerie/) finden Sie jetzt auch **Videos aus der Luft**. Darin zeige ich Ihnen den Thurgau aus verschiedenen Blickwinkeln. Weitere Videos folgen laufend.

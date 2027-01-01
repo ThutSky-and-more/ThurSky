@@ -2305,11 +2305,5 @@ html[data-season="winter"] .site-footer::before {
   gap: 1rem;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
 }
-.hero-actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: .75rem;
-  margin-top: 1.25rem;
-}
+.home-request { text-align: center; margin-bottom: 1.5rem; }
 .service-card[id] { scroll-margin-top: 8rem; }
